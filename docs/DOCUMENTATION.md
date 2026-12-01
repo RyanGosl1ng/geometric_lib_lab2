@@ -82,3 +82,11 @@ Geometric Lib — библиотека на Python для вычисления
 
     print(circle.area(5))
     print(square.perimeter(4))
+
+## Геометрические фигуры
+
+![Круг и квадрат](figures.svg)
+
+## Полезные ссылки
+
+[Документация Python](https://docs.python.org/3/)

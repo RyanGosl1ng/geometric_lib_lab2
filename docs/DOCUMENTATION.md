@@ -104,3 +104,7 @@ python3 -B -m doctest -v circle.py square.py
 ```
 
 Результат: 4 теста успешно пройдены.
+
+<a href="https://www.python.org/">
+    <img src="https://www.python.org/static/favicon.ico" width="50" height="50">
+</a>

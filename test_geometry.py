@@ -80,12 +80,12 @@ class TriangleTestCase(unittest.TestCase):
         self.assertEqual(triangle.perimeter(3, 4, 5), 12)
 
     def test_perimeter_zero(self):
-        self.assertEqual(triangle.perimeter(0, 0, 0), 0)
+        self.assertEqual(triangle.perimeter(0, 100000, 0), 0)
 
     def test_perimeter_fraction(self):
         self.assertEqual(triangle.perimeter(1.5, 2, 2.5), 6)
 
-# 
+
 
 if __name__ == '__main__':
     unittest.main()
